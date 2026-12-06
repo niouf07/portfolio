@@ -8,7 +8,7 @@
       content="Get in touch with Niouf about projects, collaborations, and commissions."
     />
     <link rel="stylesheet" href="./css/index.css" />
-    <link rel="icon" href="./image/PORTRAIT COMPLET SANS FOND.png" />
+    <link rel="icon" href="./image/icoTempo.jpg" />
     <title>Contact | Niouf</title>
   </head>
   <body>
@@ -16,7 +16,7 @@
       <nav aria-label="Main navigation">
         <a class="brand-link" href="./index.html">
           <img
-            src="./image/PORTRAIT COMPLET SANS FOND.png"
+            src="./image/icoTempo.jpg"
             alt=""
             aria-hidden="true"
           />
@@ -34,31 +34,67 @@
     </header>
 
     <main>
-      <section aria-labelledby="page-title">
+      <section class="contact-page" aria-labelledby="page-title">
         <h1 id="page-title">Get in touch</h1>
         <p>
           Have a question, want to discuss a project, or interested in a
-          commission? Send me an email and tell me a little about it.
+          commission? Choose a way to connect below.
         </p>
-        <p>Click the address to copy it, then paste it into your email app.</p>
-        <p class="contact-actions">
-          <button
-            id="copy-email"
-            type="button"
-            aria-label="Copy email address"
-            title="Copy email address"
-          >
-            contact@niouf.dev
-          </button>
-          <span
-            id="copy-status"
-            class="copy-status"
-            role="status"
-            aria-live="polite"
-          ></span>
-        </p>
+        <div class="contact-grid">
+          <article class="contact-card">
+            <h2>GitHub</h2>
+            <p>See my repositories and projects.</p>
+            <a
+              href="https://github.com/niouf07"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Visit my GitHub
+            </a>
+          </article>
+          <article class="contact-card">
+            <h2>Discord</h2>
+            <p>
+              Copy my username, then choose Add Friend in Discord and paste it.
+            </p>
+            <button
+              type="button"
+              data-copy-value="niouf_"
+              data-copy-label="Discord username"
+            >
+              niouf_
+            </button>
+          </article>
+          <article class="contact-card">
+            <h2>Email</h2>
+            <p>Copy my address and paste it into your email app.</p>
+            <button
+              type="button"
+              data-copy-value="contact@niouf.dev"
+              data-copy-label="Email address"
+            >
+              contact@niouf.dev
+            </button>
+          </article>
+        </div>
+        <p
+          id="copy-status"
+          class="copy-status"
+          role="status"
+          aria-live="polite"
+        ></p>
       </section>
     </main>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <p class="site-footer__copyright">
+          &copy; 2026 Niouf. All rights reserved.
+        </p>
+        <a class="site-footer__link" href="./mentions-legales.html">
+          Mentions légales
+        </a>
+      </div>
+    </footer>
     <script src="./js/theme.js" defer></script>
     <script src="./js/contact.js" defer></script>
   </body>
